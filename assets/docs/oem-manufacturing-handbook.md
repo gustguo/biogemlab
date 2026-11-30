@@ -6,7 +6,7 @@
 **Effective Date:** July 13, 2026  
 **Classification:** Confidential — Authorized Partners Only  
 **Document Owner:** BioGem Lab / Luoyang Life Gem Technology Co., Ltd.  
-**Last Updated:** July 26, 2026
+**Last Updated:** November 29, 2026
 
 ---
 
@@ -124,21 +124,20 @@ The partner has full control over the following:
 
 BioGem Lab supports partner-branded certificate sleeves and documentation for the default CCIC certificate option (ILDA upgrade available). Official gemological certificates remain in their original third-party format and cannot be altered.
 
-### Branded Certificate Requirements
+### Branded Sleeve & Documentation Requirements
 
 | Parameter | Minimum |
 |-----------|---------|
-| Order quantity for first branded certificate run | 5 certificates |
+| Order quantity for first branded sleeve run | 5 certificates |
 | Artwork format | Vector (AI/EPS/PDF) |
 | Logo size | Minimum 300 DPI for print |
 | Turnaround for first proof | 5 business days |
 | Revision rounds included | 2 |
 
-### Certificate Upgrade: Partner Logo on IGI/GIA
+### Third-Party Certificates Cannot Carry Partner Branding
 
-- IGI and GIA certificates can display the partner's brand name in the "Retailer" or "Brand" field
-- This is handled directly by the grading lab, not by BioGem Lab
-- Partner must provide written authorization for IGI/GIA to use their brand name
+- No gemological certificate — CCIC, ILDA, IGI, or GIA — can display a partner's brand name or logo; every report is issued in the issuing body's original format
+- Partner branding applies to certificate sleeves, presentation documentation, packaging, and shipping materials only
 
 ---
 
@@ -432,7 +431,7 @@ All standard orders include a CCIC (China Certification & Inspection Group) cert
 | Added lead time | +5–7 days |
 | Fee structure | Quoted per grading lab rates |
 | Grading depth | Full 4C report with proportions diagram |
-| Partner branding | Partner name in "Retailer" field |
+| Partner branding | Not available — original format only |
 | Recommended for | Partners whose end customers recognize IGI |
 
 ## 8.3 Upgrade: GIA Certificate
@@ -442,16 +441,16 @@ All standard orders include a CCIC (China Certification & Inspection Group) cert
 | Added lead time | +10–14 days |
 | Fee structure | Quoted per grading lab rates |
 | Grading depth | Full GIA grading report |
-| Partner branding | Partner name in "Report Comments" or "Retailer" field |
+| Partner branding | Not available — GIA reports are issued in original format only |
 | Recommended for | Premium positioning, US market |
 
-## 8.4 Certificate with Partner Brand
+## 8.4 Certificate Branding Policy
 
-| Certificate Type | Partner Logo Possible | Process |
+| Certificate Type | Partner Logo on Certificate | Partner Branding Applies To |
 |-----------------|----------------------|---------|
-| CCIC (default), ILDA optional | ✅ Yes | BioGem Lab handles design; 5-certificate minimum |
-| IGI | ✅ Yes | Partner submits brand authorization to IGI directly |
-| GIA | ✅ Yes | Partner submits brand authorization to GIA directly |
+| CCIC (default), ILDA optional | ❌ No — original third-party format only | Sleeves, documentation, packaging |
+| IGI | ❌ No — original third-party format only | Sleeves, documentation, packaging |
+| GIA | ❌ No — original third-party format only | Sleeves, documentation, packaging |
 
 ---
 
