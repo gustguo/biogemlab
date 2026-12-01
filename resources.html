@@ -148,12 +148,12 @@
                             </svg>
                             View Document
                         </a>
-                        <a href="assets/docs/hpht-technology-overview.pdf" download class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
+                        <button onclick="openLeadModal('HPHT Technology Overview','hpht-technology-overview.pdf')" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
                             </svg>
                             Download
-                        </a>
+                        </button>
                     </div>
                 </div>
 
@@ -183,12 +183,12 @@
                             </svg>
                             View Document
                         </a>
-                        <a href="assets/docs/carbon-extraction-guide.pdf" download class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
+                        <button onclick="openLeadModal('Carbon Extraction Guide','carbon-extraction-guide.pdf')" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
                             </svg>
                             Download
-                        </a>
+                        </button>
                     </div>
                 </div>
 
@@ -218,12 +218,12 @@
                             </svg>
                             View Document
                         </a>
-                        <a href="assets/docs/oem-manufacturing-handbook.pdf" download class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
+                        <button onclick="openLeadModal('OEM Manufacturing Handbook','oem-manufacturing-handbook.pdf')" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
                             </svg>
                             Download
-                        </a>
+                        </button>
                     </div>
                 </div>
 
@@ -253,12 +253,12 @@
                             </svg>
                             View Document
                         </a>
-                        <a href="assets/docs/memorial-diamond-industry-report-2026.pdf" download class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
+                        <button onclick="openLeadModal('Memorial Diamond Industry Report 2026','memorial-diamond-industry-report-2026.pdf')" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
                             </svg>
                             Download
-                        </a>
+                        </button>
                     </div>
                 </div>
 
@@ -288,12 +288,12 @@
                             </svg>
                             View Document
                         </a>
-                        <a href="assets/docs/patent-zl201010565778.9.pdf" download class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
+                        <button onclick="openLeadModal('Patent Document','patent-zl201010565778.9.pdf')" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 border border-gray-200 hover:border-gray-300 text-gray-700 text-sm font-medium rounded-lg transition bg-white">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
                             </svg>
                             Download
-                        </a>
+                        </button>
                     </div>
                 </div>
 
@@ -340,8 +340,10 @@
                 </button>
             </div>
             <div class="p-6">
-                <p class="text-gray-600 text-sm mb-6">Enter your details to request <strong id="leadDocTitle" class="text-brand-dark">the document</strong>. We'll send it to your email once it's available, along with occasional updates on memorial diamond manufacturing and B2B partnership opportunities.</p>
+                <p class="text-gray-600 text-sm mb-6">Enter your details and the download of <strong id="leadDocTitle" class="text-brand-dark">the document</strong> will start immediately. We may send occasional updates on memorial diamond manufacturing and B2B partnership — no spam, ever.</p>
                 <form id="leadForm" onsubmit="handleLeadSubmit(event)" class="space-y-4">
+                    <input type="hidden" id="leadDocFile" name="document" value="">
+                    <input type="hidden" id="leadSubject" name="_subject" value="Resource download request">
                     <div>
                         <label class="block text-xs font-medium text-gray-700 mb-1">Name</label>
                         <input type="text" name="name" required class="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold/50 focus:border-brand-gold" placeholder="Your full name">
@@ -359,9 +361,10 @@
                         <input type="text" name="country" required class="w-full px-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold/50 focus:border-brand-gold" placeholder="United States">
                     </div>
                     <button type="submit" class="w-full px-4 py-2.5 bg-brand-gold hover:bg-brand-gold/90 text-brand-dark text-sm font-semibold rounded-lg transition">
-                        Submit Request
+                        Submit &amp; Download
                     </button>
-                    <p class="text-xs text-gray-400 text-center">We respect your privacy. No spam, ever.</p>
+                    <button type="button" onclick="skipLeadForm()" class="w-full text-xs text-gray-400 hover:text-gray-600 transition text-center pt-1">Skip and download directly</button>
+                    <p class="text-xs text-gray-400 text-center">We respect your privacy. See our <a href="privacy.html" class="underline hover:text-gray-600">privacy policy</a>.</p>
                 </form>
             </div>
         </div>
@@ -500,6 +503,7 @@
         function openLeadModal(title, file) {
             document.getElementById('leadDocTitle').textContent = title;
             document.getElementById('leadDocFile').value = file;
+            document.getElementById('leadSubject').value = 'Resource download: ' + title;
             document.getElementById('leadModal').classList.add('active');
             document.body.style.overflow = 'hidden';
         }
@@ -509,19 +513,41 @@
             document.body.style.overflow = '';
         }
 
-        function handleLeadSubmit(e) {
-            e.preventDefault();
-            // In production, this would submit to a backend/CRM
-            // For now, simulate success and trigger download
-            const file = document.getElementById('leadDocFile').value;
-            closeLeadModal();
-            // Trigger download
+        function triggerDownload(file) {
+            if (!file) return;
             const a = document.createElement('a');
             a.href = 'assets/docs/' + file;
             a.download = file;
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
+        }
+
+        async function handleLeadSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+            const file = document.getElementById('leadDocFile').value;
+            const data = Object.fromEntries(new FormData(form).entries());
+            data._template = 'table';
+            data._captcha = 'false';
+            try {
+                await fetch('https://formsubmit.co/ajax/partners@biogemlab.com', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+            } catch (err) {
+                // Delivery of the document is never blocked by a submission failure
+            }
+            closeLeadModal();
+            triggerDownload(file);
+            form.reset();
+        }
+
+        function skipLeadForm() {
+            const file = document.getElementById('leadDocFile').value;
+            closeLeadModal();
+            triggerDownload(file);
         }
 
         // PDF Viewer Modal
