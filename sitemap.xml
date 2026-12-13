@@ -61,7 +61,7 @@
   <!-- Core Pages -->
   <url>
     <loc>https://www.biogemlab.com/technology.html</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -384,6 +384,12 @@
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.biogemlab.com/blog/memorial-diamond-oem-vs-white-label.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.biogemlab.com/blog/oem-memorial-diamond-manufacturing.html</loc>
