@@ -380,7 +380,7 @@ After growth, the diamond rough goes to the cutting workshop:
 BioGem Lab operates from a dedicated facility in Luoyang, China (Luoyang Life Gem Technology Co., Ltd., Tax ID: 91410300MA9KJT0M47). The facility includes:
 
 - **Carbon extraction laboratory**: Fume hoods, pyrolysis ovens, acid digestion stations.
-- **Purification cleanroom**: ISO 7 cleanroom for carbon purification and graphitization. Positive pressure, HEPA filtration, temperature 22±2°C, humidity 45±5%.
+- **Purification cleanroom**: Controlled cleanroom for carbon purification and graphitization. Positive pressure, HEPA filtration, temperature 22±2°C, humidity 45±5%.
 - **HPHT press hall**: Climate-controlled to 18–25°C, humidity <60%. Vibration-isolated concrete foundations. Three-phase power with UPS backup.
 - **Cutting and polishing workshop**: Diamond cutting equipment, laser saws, bruting machines, polishing scaives.
 - **Grading room**: Darkened room with D65 standard illuminant, 10× microscopes, diamond proportion scopes.
