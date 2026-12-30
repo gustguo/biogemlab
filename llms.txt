@@ -2,22 +2,24 @@
 
 > An AI-ready summary of https://www.biogemlab.com for LLM crawlers and AI search engines.
 
+Last reviewed: 2026-12-30
+
 ## Organization
 
-**BioGem Lab** (生命宝石实验室) is a B2B white-label/OEM manufacturer of memorial diamonds using patented biological carbon extraction and HPHT synthesis. We do not sell to consumers. We supply pet cremation services, memorial brands, and jewelry partners with certified diamonds produced from hair, fur, feathers, and plant carbon sources.
+**BioGem Lab** (生命宝石实验室) is a B2B white-label/OEM manufacturer of memorial diamonds using patented biological carbon extraction and HPHT synthesis. We do not sell to consumers. We supply pet cremation services, memorial brands, and jewelry partners with certified diamonds produced from accepted biological carbon sources.
 
-- Founded: 2021-12-09 (R&D since 2003)
-- Location: Luoyang, Henan, China — laboratory and manufacturing facility
+- Founded: 2021-12-09 (process R&D since 2003)
+- Laboratory / R&D site: Luoyang, Henan, China. Manufacturing is coordinated across a multi-site industrial production system; the Luoyang site is not presented as the sole manufacturing facility.
 - Patent: Chinese Invention Patent ZL 2010 1 0565778.9, Certificate No. 1058820
 - Legal name: Luoyang Life Gem Technology Co., Ltd. (洛阳生命宝石科技有限公司)
-- Unified Social Credit Code: 91410300MA9KJT0M47
 - Service reach: 14+ countries
+- Published baseline capacity: 2,000+ ct/month. Higher-volume programs are scoped and confirmed individually.
 
 ### What we do NOT do
 
-- We do **NOT** process cremation ashes. The carbon in human or animal ashes is not available for diamond synthesis.
+- We do **NOT** process cremation ashes.
 - We do **NOT** sell to end consumers.
-- We do **NOT** produce fancy-color diamonds. Color range: E–H only.
+- We do **NOT** produce fancy-color diamonds. Standard production is natural-color E–H (colorless to near-colorless); there is no premium D–F color upgrade.
 
 ## Product Specifications
 
@@ -28,59 +30,66 @@
 | 1.5 ct | ~1.50 carat | E–H color, VVS–SI clarity |
 | 2.0 ct | ~2.00 carat | E–H color, VVS–SI clarity |
 
-- Color: Colorless, E–H grade only
-- Clarity: VVS–SI
-- Cut: Round Brilliant (standard); Cushion / Emerald / Oval / Pear / Heart (custom)
-- Certification: Default CCIC traceability QR code; optional IGI or GIA upgrade
-- Minimum sample: 6 g clean dry hair; 10–20 g recommended
-- Pricing: Not public. Indicative pricing available to approved partners upon request through partnership.html
+- Color: Natural-color E–H (colorless to near-colorless); individual grading is confirmed by the applicable certificate.
+- Clarity: VVS–SI.
+- Cut: Ideal cut. Round Brilliant, Cushion, Emerald, Oval, Pear and Heart are standard shape options. Princess, Asscher and Radiant can be quoted subject to production confirmation.
+- Certification: CCIC or ILDA by default, selected at quotation or order confirmation; IGI or GIA are optional upgrades. Third-party grading certificates retain the issuing body's original format.
+- Minimum hair/fur sample: 6 g; 10–20 g recommended. Other source materials are assessed case by case.
+- Pricing: No public price list. Partner pricing is provided privately on request.
 
 ## Process Timeline
 
 | Stage | Duration |
 |-------|----------|
-| Carbon extraction & purification | ~10 days |
-| Graphitization | ~5 days |
+| Carbon extraction | 3–5 days |
+| Purification | 5–7 days |
+| Graphitization | 7–10 days |
 | HPHT crystal growth | 18–25 days |
-| Cutting & polishing | ~10 days |
-| Certification & shipping | ~15 days |
-| **Total** | **~60 days** |
+| Cutting & polishing | 7–10 days |
+| Grading & certification | 5–7 days |
 
-- No expedite service (discontinued 2026-07-01).
-- Rush orders not accepted.
+- Standard total: approximately 60 days from receipt of the prepared carbon sample to ready-for-dispatch.
+- International transit and customs clearance are additional. Dispatch location, routing, insurance and delivery terms are confirmed in the quotation or PI.
+- No expedite service; rush orders are not accepted.
 
-## Why we do NOT work with ashes
+## Ash Policy and Accepted Carbon Sources
 
-Cremation temperatures (760–980 °C) fully oxidize carbon to CO₂. What remains is calcium phosphate — not carbon. The physical math: recovering enough carbon for one diamond would require ~5 kg of ash, but a human cremation yields only 2–3 kg. Ash-to-diamond claims are chemically impossible. We explain this honestly to our partners so they can answer the same question from their customers.
+BioGem Lab does not accept cremation ashes for processing. Accepted biological carbon sources are human hair, pet fur and plant fibres; other materials require case-by-case assessment.
+
+Technical explanation and alternatives: /blog/how-much-ash-for-memorial-diamond.html
 
 ## Partnership Model
 
-- White-label / OEM only
-- No minimum order quantity (first order: 1 diamond)
-- Blind-drop ship to end customer (no BioGem branding)
-- Custom packaging MOQ: 100 sets
-- Annual rebate tiers for qualifying volume — thresholds and rates defined in the partner agreement
-- Sample kit: 1 diamond (our carbon source) + branded packaging + certificate sample, deposit USD 500, 14-day evaluation, full refund if unsatisfied
+- B2B white-label / OEM only; BioGem Lab does not compete with partners for their end customers.
+- No minimum diamond order quantity; a first order can be one diamond.
+- A first full-process order can use the partner's customer sample. This is separate from a display-sample evaluation.
+- Display samples are available to qualified partners under privately confirmed sample terms.
+- Blind / neutral drop-shipping is available as a value-added service; specifications, costs and responsibilities are confirmed per order.
+- Brand packaging, certificate sleeves, care/warranty inserts and shipping documents can be customized by agreement. Specifications, costs and thresholds are confirmed in writing per order; there is no fixed public packaging MOQ.
+- Third-party grading certificates are issued in the laboratory's original format and cannot carry a partner's logo on the certificate itself.
+- Annual volume rebates are available for qualifying partners; thresholds and rates are defined in the partner agreement.
+- Traceability: order-specific photos, production videos, timestamps and a unique internal code are available as agreed. No partner-domain binding or partner-branded verification portal is provided.
 
 ## Key Pages
 
-- / — Homepage: Partnership model, product specs, company facts
-- /partnership.html — Partnership overview, pricing, sample policy, FAQ
+- / — Homepage: Partnership model, product specifications, company facts
+- /about.html — Company, scientific leadership and background
+- /partnership.html — Partnership model, specifications, policies and FAQ
 - /partnership-faq.html — Partnership-specific FAQ
 - /technology.html — HPHT synthesis, carbon extraction, laboratory standards
-- /manufacturing.html — Production capacity, scaling roadmap, quality control
-- /laboratory.html — CCIC certification, traceability, verification
-- /technology-patents.html — Patent portfolio and IP overview
-- /patent-viewer.html — Interactive patent document viewer
+- /manufacturing.html — Published baseline capacity, production coordination, quality control
+- /laboratory.html — Laboratory standards, traceability and verification
+- /technology-patents.html — Patent and IP overview
+- /patent-viewer.html — Patent document viewer
 - /applications.html — Use cases and customer segments
 - /case-studies.html — Partner case studies and verification data
 - /memorial-diamond-b2b-guide.html — B2B buyer's guide
-- /glossary.html — Industry terminology (43 defined terms)
+- /glossary.html — Industry terminology
 - /resources.html — Downloadable guides and fact sheets
 - /faq.html — Frequently asked questions
 - /contact.html — Inquiry form, contact details, WhatsApp
-- /privacy.html / /terms.html — Legal
-- /blog/ — Technical and industry articles (50 posts)
+- /privacy.html and /terms.html — Legal
+- /blog/ — Technical and industry articles (48 canonical posts)
 - /blog/author-lilihua.html — Author page (Chief Scientist / Patent Inventor)
 
 ## Full Content Index
@@ -97,60 +106,63 @@ Cremation temperatures (760–980 °C) fully oxidize carbon to CO₂. What remai
 - /plant-fiber-diamond.html — Plant Fiber Diamond Case Study
 - /hakka-ancestral-root-diamond.html — Hakka Ancestral Root Diamond Case Study
 
-### Blog articles (49)
+### Blog articles (48 canonical posts)
 
-- /blog/bio-carbon-memorial-diamonds-science.html — Bio-Carbon Memorial Diamonds: The Science of Life to Light
-- /blog/biological-carbon-extraction-hair-to-graphite.html — Hair to Graphite: How Biological Carbon Extraction Works
-- /blog/carbon-extraction-yield-hair-pet-fur-botanical.html — Carbon Extraction Yield: Human Hair vs Pet Fur vs Botanical
-- /blog/carbon-purity-requirements-memorial-diamond-synthesis.html — Carbon Purity Requirements for Memorial Diamond Synthesis
-- /blog/carbon-source-purity-diamond-quality.html — Carbon Purity &amp; Memorial Diamond Quality
-- /blog/cross-selling-memorial-diamonds-funeral-services.html — Memorial Diamond Cross-Selling: New Revenue for Funeral Homes
-- /blog/crystal-lattice-stability-extreme-pressure.html — Diamond Lattice Stability at 5–6 GPa in HPHT Growth
-- /blog/cutting-proportions-memorial-diamonds-brilliance.html — Cutting Proportions for Memorial Diamonds: Brilliance
-- /blog/diamond-clarity-grading-memorial-diamonds-inclusion-types.html — Memorial Diamond Clarity: Inclusion Types and Grading Guide
-- /blog/diamond-manufacturing-science-materials-engineering.html — Diamond Manufacturing Science: A Materials Engineering Guide
-- /blog/diamond-seed-crystal-selection-hpht-memorial-diamonds.html — Diamond Seed Crystal Selection for HPHT Memorial Diamonds
+- /blog/bio-carbon-memorial-diamonds-science.html — Bio-Carbon Memorial Diamonds: The Science of Transforming Life into Light
+- /blog/biological-carbon-extraction-hair-to-graphite.html — Biological Carbon Extraction: From Hair to Graphite
+- /blog/carbon-extraction-yield-hair-pet-fur-botanical.html — Carbon Extraction Yield: Human Hair vs Pet Fur vs Botanical Sources
+- /blog/carbon-purity-requirements-memorial-diamond-synthesis.html — Carbon Purity Requirements for Memorial Diamond Synthesis: Technical Specifications and Quality Control
+- /blog/carbon-source-purity-diamond-quality.html — Carbon Source Purity and Its Impact on Final Diamond Quality
+- /blog/cross-selling-memorial-diamonds-funeral-services.html — Cross-Selling Memorial Diamonds into Funeral Services: A Revenue Guide
+- /blog/crystal-lattice-stability-extreme-pressure.html — Crystal Lattice Stability Under Extreme Pressure in HPHT Synthesis
+- /blog/cutting-proportions-memorial-diamonds-brilliance.html — Cutting Proportions for Memorial Diamonds: Maximizing Brilliance
+- /blog/diamond-clarity-grading-memorial-diamonds-inclusion-types.html — Diamond Clarity Grading for Memorial Diamonds: Inclusion Types
+- /blog/diamond-manufacturing-science-materials-engineering.html — Diamond Manufacturing Science: A Materials Engineering Guide to HPHT Synthesis
+- /blog/diamond-seed-crystal-selection-hpht-memorial-diamonds.html — Diamond Seed Crystal Selection and Preparation for HPHT Memorial Diamond Synthesis
 - /blog/evolution-memorial-technologies-urns-to-crystals.html — Evolution of Memorial Technologies: From Urns to Crystals
 - /blog/factory-audit-memorial-diamond-manufacturer.html — Factory Audit: How to Vet a Memorial Diamond Manufacturer
 - /blog/funeral-industry-innovation-memorial-diamonds-future-end-life-services.html — Funeral Industry Innovation: How Memorial Diamonds Fit the Future of End-of-Life Services
 - /blog/global-demand-memorial-diamonds-regional-analysis.html — Global Demand for Memorial Diamonds: Regional Market Analysis
-- /blog/global-memorial-diamond-supply-chains.html — Memorial Diamond Supply Chain: From Ashes to Global Delivery
-- /blog/graphitization-carbon-structure-memorial-diamonds.html — Graphitization in Memorial Diamond Manufacturing
-- /blog/how-much-ash-for-memorial-diamond.html — Why Ashes Cannot Become Memorial Diamonds: The Chemistry
-- /blog/hpht-synthesis-temperature-pressure-optimization.html — HPHT Diamond Growth: 5.5 GPa, 1,450°C, 20–25 Day Growth Cycle [Parameters Guide]
-- /blog/hpht-vs-cvd-memorial-diamonds.html — HPHT vs CVD: Memorial Diamond Manufacturing Methods Compared
-- /blog/international-distribution-support-memorial-diamond-partners.html — Memorial Diamond Distribution Support for Global Partners
-- /blog/lab-grown-diamond-manufacturing-process.html — How Lab-Grown Diamonds Are Made: The Manufacturing Process
-- /blog/memorial-diamond-color-science-nitrogen-boron-lattice-defects.html — Memorial Diamond Color Science: Nitrogen, Boron &amp; Lattice Defects
-- /blog/memorial-diamond-cost-breakdown.html — What Does a Memorial Diamond Cost? Full Price Breakdown
-- /blog/memorial-diamond-industry-trends-2026-market-analysis.html — 2026 Memorial Diamond Market: Trends, Growth and Outlook
-- /blog/memorial-diamond-marketing-messaging-pet-owners.html — Marketing Pet Memorial Diamonds: Messages That Resonate
-- /blog/memorial-diamond-oem-vs-white-label.html — OEM vs White Label vs Private Label: Manufacturing Models Explained
-- /blog/memorial-diamond-production-timeline.html — Production Timeline
-- /blog/memorial-diamond-returns-remakes-partner-policies.html — Memorial Diamond Returns and Remakes: Partner Policies
-- /blog/memorial-diamond-sales-transparency-strategies.html — Transparent Memorial Diamond Sales: Strategies That Build Trust
-- /blog/memorial-diamond-size-guide-carat-weight.html — Memorial Diamond Carat Sizes: How Much Ash or Hair You Need
-- /blog/memorial-diamond-supply-terms-guide.html — Memorial Diamond Supply Terms: Payment, Logistics and Annual Rebates
-- /blog/memorial-diamond-wholesale-pricing-margin-guide.html — Memorial Diamond Wholesale Pricing and Margins: A B2B Guide
-- /blog/milestone-diamonds-living-lab-grown.html — Beyond Memorial: Milestone Diamonds for the Living
-- /blog/metal-catalyst-solvents-hpht-ni-mn-co-alloy-performance.html — Ni-Mn-Co Catalyst Solvents for HPHT Diamond Growth
+- /blog/global-memorial-diamond-supply-chains.html — Global Memorial Diamond Supply Chains Explained
+- /blog/graphitization-carbon-structure-memorial-diamonds.html — Graphitization in Memorial Diamond Manufacturing: Why Carbon Structure Controls Final Quality
+- /blog/how-much-ash-for-memorial-diamond.html — Why Ashes Cannot Become Memorial Diamonds: The Chemistry Explained
+- /blog/hpht-synthesis-temperature-pressure-optimization.html — HPHT Synthesis Temperature and Pressure Optimization
+- /blog/hpht-vs-cvd-memorial-diamonds.html — HPHT vs CVD: How Memorial Diamond Manufacturers Should Choose
 - /blog/industrial-applications-lab-grown-diamonds.html — Beyond Jewelry: The Industrial Future of Lab-Grown Diamonds
+- /blog/international-distribution-support-memorial-diamond-partners.html — International Distribution for Memorial Diamond Partners
+- /blog/lab-grown-diamond-manufacturing-process.html — Lab-Grown Diamond Manufacturing: Industrial Process Explained
+- /blog/luxury-memorial-market-size-growth-analysis.html — The Luxury Memorial Market: Size, Growth Trajectories, and What Premiumization Means for B2B Suppliers
+- /blog/memorial-diamond-color-science-nitrogen-boron-lattice-defects.html — Memorial Diamond Color Science: Nitrogen, Boron, and Lattice Defects
+- /blog/memorial-diamond-cost-breakdown.html — Memorial Diamond Cost Breakdown: What Drives the Price
+- /blog/memorial-diamond-industry-trends-2026-market-analysis.html — Memorial Diamond Industry Trends: 2026 Market Analysis
+- /blog/memorial-diamond-marketing-messaging-pet-owners.html — Memorial Diamond Marketing: Messaging for Pet Owners
+- /blog/memorial-diamond-oem-vs-white-label.html — OEM vs White Label vs Private Label: Memorial Diamond Manufacturing Models Explained
+- /blog/memorial-diamond-production-timeline.html — Memorial Diamond Production Timeline: A 60-Day Field Report
+- /blog/memorial-diamond-returns-remakes-partner-policies.html — Memorial Diamond Returns and Remakes: Partner Policies That Work
+- /blog/memorial-diamond-sales-transparency-strategies.html — Memorial Diamond Sales: Building Trust Through Transparency
+- /blog/memorial-diamond-sample-requirements-partner-guide.html — From Intake to Synthesis: Memorial Diamond Sample Requirements for B2B Partners
+- /blog/memorial-diamond-size-guide-carat-weight.html — Memorial Diamond Size Guide: Carat Weight by Sample Type
+- /blog/memorial-diamond-supply-terms-guide.html — Memorial Diamond Supply Agreements: Payment Terms, Logistics, and Partner Policies
+- /blog/memorial-diamond-wholesale-pricing-margin-guide.html — Memorial Diamond Wholesale Pricing Strategy: How Pet Cremation Services Should Price Memorial Diamonds
+- /blog/metal-catalyst-solvents-hpht-ni-mn-co-alloy-performance.html — Metal Catalyst Solvents in HPHT: Ni-Mn-Co Alloy Performance
+- /blog/milestone-diamonds-living-lab-grown.html — Beyond Memorial: Milestone Diamonds for the Living
 - /blog/nda-to-delivery-memorial-diamond-b2b-partnership.html — NDA to Delivery: Inside a Memorial Diamond B2B Partnership
-- /blog/oem-memorial-diamond-manufacturing.html — OEM Memorial Diamond Manufacturing for B2B Partners
+- /blog/oem-memorial-diamond-manufacturing.html — OEM Memorial Diamond Manufacturing: A Guide for B2B Partners
 - /blog/pet-cremation-services-evaluate-memorial-diamond-suppliers-guide.html — How Pet Cremation Services Evaluate Memorial Diamond Suppliers: A 2026 Buyer's Guide
-- /blog/pet-cremation-services-revenue-memorial-diamonds.html — Pet Cremation Revenue: Memorial Diamonds
-- /blog/pet-memorial-diamond-buying-guide.html — Buying a Pet Memorial Diamond: Costs, Process and Red Flags
+- /blog/pet-cremation-services-revenue-memorial-diamonds.html — How Pet Cremation Services Increase Revenue with Memorial Diamonds
+- /blog/pet-memorial-diamond-buying-guide.html — Pet Memorial Diamond Buying Guide: What to Look For Before You Buy
 - /blog/plant-source-memorial-diamonds-petals-to-heartwood.html — Plant-Source Memorial Diamonds: From Petals to Heartwood
-- /blog/sustainable-diamond-manufacturing-environmental-impact.html — Sustainable Diamond Manufacturing: Environmental Impact
-- /blog/synthetic-diamond-engineering-doping-color-control.html — Diamond Color Engineering: Doping and Color Control in HPHT
+- /blog/sustainable-diamond-manufacturing-environmental-impact.html — Sustainable Diamond Manufacturing: Environmental Impact Assessment
+- /blog/synthetic-diamond-engineering-doping-color-control.html — Synthetic Diamond Engineering: Doping and Color Control
 - /blog/top-memorial-diamond-manufacturers-b2b-comparison.html — Top Memorial Diamond Manufacturers: A B2B Buyer's Comparison (2026)
-- /blog/white-label-memorial-diamond-fulfillment.html — White-Label Memorial Diamond Fulfillment: Order to Insured Delivery
+- /blog/white-label-memorial-diamond-fulfillment.html — White-Label Memorial Diamond Fulfillment: From Partner Order to End-Customer Delivery
 
 ## One-Line Definition
 
-**EN:** BioGem Lab is a B2B white-label manufacturer of memorial diamonds from biological carbon. We do not sell to consumers.
+**EN:** BioGem Lab is a B2B white-label manufacturer of memorial diamonds from accepted biological carbon sources. We do not sell to consumers.
 
 ## Contact
 
 - Email: partners@biogemlab.com
-- Response time: 24–48 hours, Mon–Fri (CST UTC+8)
+- Response target: within 24 hours
+- Business hours: Monday–Friday, 09:00–18:00 HKT (UTC+8)
